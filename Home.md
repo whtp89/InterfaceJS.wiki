@@ -23,5 +23,16 @@ Interface members may **not** be initialized. Any attempt to initialize interfac
 
 ### How to implement interface?
 
-`var someObject = {};
-IPerson.extend(someObject);`
+The following code snippet contains a simple object. The object may or may not contain properties.
+
+`var someObject = {};`
+
+The following code will extend the **someObject** object with the **IPerson** interface members. The members are initialized to **null** once in the new object.
+
+`IPerson.extend(someObject);`
+
+**someObject** now contains 2 extra properties it didn't have before (name, age). This is how **someObject** looks like at this point.
+
+`someObject = { name: null, age: null }`
+
+## To be continued...
