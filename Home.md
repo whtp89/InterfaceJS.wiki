@@ -15,13 +15,13 @@ var IPerson = interface({
 });
 `
 
-The above snippet creates an interface called **IPerson** with two members (name, age). Each interface member represents a property that will be extended into any other object using the **IPerson** interface.
+The above snippet creates an interface called **IPerson** with two members (name, age). Each interface member represents a property that will be extended into any other object.
 
-Please note that the value of interface members are the constructors of the intended type. Example, since we want the **name** member to be of type **string** we pass in the **String** constructor as its value.
+Please note that the value of an interface members is the constructor of the intended type. Example, since we want the **name** member to be of type **string** we pass in the **String** constructor as its value.
 
 Interface members may **not** be initialized. Any attempt to initialize interface members will cause the program to throw an error. Interface members will be initialized to **null** by default.
 
-### How to extend interface?
+### How to extend an interface into an object?
 
 The following code snippet contains a simple object. The object may or may not contain properties.
 
