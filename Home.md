@@ -29,10 +29,35 @@ The following code snippet contains a simple object. The object may or may not c
 
 The following code will extend the **someObject** object with the **IPerson** interface members. The members are initialized to **null** once in the new object.
 
-`IPerson.extend(someObject);`
+`IPerson.extend( someObject );`
 
 **someObject** now contains 2 extra properties it didn't have before (name, age). This is how **someObject** looks like at this point.
 
 `someObject = { name: null, age: null }`
 
-## To be continued...
+### How to check for implementation
+
+Once an object is extended by an interface you can check if all interface members have been properly implemented. The following code returns **true** or **false** based on whether the properties have been implemented.
+
+`IPerson.implemented( someObject )`
+
+In the above case the code will return **false** since the name and age properties are still **null**.
+
+### Proper implementation
+
+A proper implementation can only be achieved when all extended interface properties are **not** null and they are of the expected type.
+
+Since we declared "name" to be of type **string** and "age" as type **number**, we have to make sure the implemented properties are of these types (string, number).
+
+`someObject.name = "John Doe";`
+`someObject.age = 26;`
+
+`IPerson.implemented( someObject ); // returns true.`
+
+Any other value type other than the ones declared in the interface (i.e. String, Number, Function, etc) will cause **.implemented** to fail and return false.
+
+### How can we make sure that an object extends an interface?
+
+In some cases we want to make sure (or check) that an abject extends an interface. to do that we use the following method.
+
+`IPerson.usedby( someObject ); // returns true.`
