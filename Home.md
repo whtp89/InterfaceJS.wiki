@@ -58,6 +58,6 @@ Any other value type other than the ones declared in the interface (i.e. String,
 
 ### How can we make sure that an object extends an interface?
 
-In some cases we want to make sure (or check) that an abject extends an interface. to do that we use the following method.
+In some cases we want to make sure (or check) that an abject extends an interface. To do so we use the **.usedby** method.
 
 `IPerson.usedby( someObject ); // returns true.`
