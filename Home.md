@@ -21,7 +21,7 @@ Please note that the value of interface members are the constructors of the inte
 
 Interface members may **not** be initialized. Any attempt to initialize interface members will cause the program to throw an error. Interface members will be initialized to **null** by default.
 
-### How to implement interface?
+### How to extend interface?
 
 The following code snippet contains a simple object. The object may or may not contain properties.
 
